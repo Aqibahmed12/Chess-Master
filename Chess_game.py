@@ -1,3 +1,5 @@
+#Author: Aqib Ahmed
+
 import tkinter as tk
 from tkinter import messagebox, ttk, scrolledtext
 from PIL import Image, ImageTk
