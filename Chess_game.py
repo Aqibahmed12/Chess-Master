@@ -1,4 +1,4 @@
-#Author: Aqib Ahmed
+#Author: Aqib Ahmed - Aror University Sukkur 
 
 import tkinter as tk
 from tkinter import messagebox, ttk, scrolledtext
